@@ -6,10 +6,10 @@
     "downloadUrl": "https://team-factory-auth.kntsesmelis.workers.dev/tiers/tiers_v65.db"
   },
   "tiers_v2": {
-    "version": 46,
-    "updated": "2026-11-25",
-    "filename": "tiers_v46.db",
-    "downloadUrl": "https://team-factory-auth.kntsesmelis.workers.dev/tiers_v2/tiers_v46.db"
+    "version": 47,
+    "updated": "2026-12-03",
+    "filename": "tiers_v47.db",
+    "downloadUrl": "https://team-factory-auth.kntsesmelis.workers.dev/tiers_v2/tiers_v47.db"
   },
   "pokemon": {
     "version": 3,
