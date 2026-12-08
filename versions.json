@@ -24,9 +24,9 @@
     "downloadUrl": "https://team-factory-auth.kntsesmelis.workers.dev/showdown_stats/showdown_stats_v14.db"
   },
   "showdown_stats_v2": {
-    "version": 14,
-    "updated": "2026-12-03",
-    "filename": "showdown_stats_v14.db",
-    "downloadUrl": "https://team-factory-auth.kntsesmelis.workers.dev/showdown_stats_v2/showdown_stats_v14.db"
+    "version": 15,
+    "updated": "2026-12-08",
+    "filename": "showdown_stats_v15.db",
+    "downloadUrl": "https://team-factory-auth.kntsesmelis.workers.dev/showdown_stats_v2/showdown_stats_v15.db"
   }
 }
