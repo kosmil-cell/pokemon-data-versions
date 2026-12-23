@@ -1,9 +1,9 @@
 {
   "tiers": {
-    "version": 66,
-    "updated": "2026-12-18",
-    "filename": "tiers_v66.db",
-    "downloadUrl": "https://team-factory-auth.kntsesmelis.workers.dev/tiers/tiers_v66.db"
+    "version": 67,
+    "updated": "2026-12-23",
+    "filename": "tiers_v67.db",
+    "downloadUrl": "https://team-factory-auth.kntsesmelis.workers.dev/tiers/tiers_v67.db"
   },
   "tiers_v2": {
     "version": 48,
